@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951060509255",
+    "project_id": "stormops-dev",
+    "storage_bucket": "stormops-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951060509255:android:d6b1a009e8385cf4cb7762",
+        "android_client_info": {
+          "package_name": "com.example.fluttertest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAk9q0J8eQ-VQpVv1MM6r-dBVVZLsqy8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

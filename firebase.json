@@ -1,0 +1,51 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "stormops-dev",
+          "appId": "1:951060509255:android:d6b1a009e8385cf4cb7762",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "stormops-dev",
+          "appId": "1:951060509255:ios:d6f17e44026f225fcb7762",
+          "fileOutput": "ios/firebase_app_id_file.json"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "stormops-dev",
+          "appId": "1:951060509255:ios:d6f17e44026f225fcb7762",
+          "fileOutput": "macos/firebase_app_id_file.json"
+        }
+      },
+      "web": {
+        "default": {
+          "projectId": "stormops-dev",
+          "appId": "1:951060509255:web:346e113588509f96cb7762"
+        }
+      },
+      "windows": {
+        "default": {
+          "projectId": "stormops-dev",
+          "appId": "1:951060509255:web:3ae92e95b18d262dcb7762"
+        }
+      }
+    },
+    "dart": {
+      "lib/firebase_options.dart": {
+        "projectId": "stormops-dev",
+        "configurations": {
+          "android": "1:951060509255:android:d6b1a009e8385cf4cb7762",
+          "ios": "1:951060509255:ios:d6f17e44026f225fcb7762",
+          "macos": "1:951060509255:ios:d6f17e44026f225fcb7762",
+          "web": "1:951060509255:web:346e113588509f96cb7762",
+          "windows": "1:951060509255:web:3ae92e95b18d262dcb7762"
+        }
+      }
+    }
+  }
+}
